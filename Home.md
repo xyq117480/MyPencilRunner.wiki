@@ -29,11 +29,16 @@ continue exploring about adding secrets.
 User test and collect feedback.
 
 Challengers:
+
 @UI
 Change of animation is not easy to control. It is also not easy to implement smooth action
 change.
+
 @Physics
 Lots of details are needed to be considered to decide whether secrets work.
+
 After feedbacks:
+
 Balance each level to get it more friendly for user to pass.
+
 Make all secrets easy to trigger and only can be triggered under certain condition.
