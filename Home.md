@@ -3,8 +3,10 @@ Welcome to the MyPencilRunner wiki!
 Name: Aihua Peng
 Andrew ID: aihuap
 Game: ForestEnd
+
 @March 17:
 Implement the general workflow, interface and data rules.
+
 @March 24:
 Finish the controls - move, jump and random occurrence.
 @March 31:
